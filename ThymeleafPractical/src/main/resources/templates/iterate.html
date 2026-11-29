@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Example of loop</title>
+</head>
+<body>
+       <h1>Going to traverse elements in collections..</h1>
+       <h2 th:text="${names}"></h2>
+
+<!--       to iterate it we will do-->
+<!--           <ul>-->
+<!--               <li th:each="n :${names}">-->
+<!--                   <span th:text="${n}"></span>-->
+<!--               </li>-->
+<!--           </ul>-->
+
+       <ul>
+           <li th:each="n,status :${names}">
+               <span th:text="${status.index}+' '+${n}"></span>
+           </li>
+       </ul>
+
+       <ul>
+           <li th:each="n,status :${names}">
+            <span th:style="${status.odd} ? 'color:red; font-weight:bold;' : ' '"th:text="${status.index}+' '+${n}"></span>
+           </li>
+       </ul>
+
+          <!--methods:
+            index,count,size,even/odd,first,last-->
+</body>
+</html>

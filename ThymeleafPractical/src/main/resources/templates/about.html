@@ -1,0 +1,35 @@
+<!-- html:5 it write the boiler plate code-->
+
+<!doctype html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Document</title>
+</head>
+<body>
+          <h1>About LearnCodeWith Durgesh</h1>
+          <h1>We are Learning Spring boot</h1>
+
+          <h2 th:text="${name}"></h2>
+          <h2 th:text="${currentDate}"></h2>
+
+<!--          //when you want to use predefined object-->
+<!--         // then you can use # with it-->
+
+          <h2 th:text="${#strings.toUpperCase(name)}"></h2>
+<!--#arrays-->
+
+          <div th:with ="a=5,b=6,n=${name}">
+
+              <h2 th:text="'Value of a is ' + ${a}"></h2>
+              <h2 th:text="${b}"></h2>
+              <h2 th:text="${n}"></h2>
+              <h2 th:text="'sum of a: '+${a}+' and b:'+${b}+' is :'+${a+b}"></h2>
+<!-- you create variable like this-->
+<!--  but they are accessible only-->
+<!--  in this div only -->
+          </div>
+
+</body>
+</html>
