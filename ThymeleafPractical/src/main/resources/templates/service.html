@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Services Page</title>
+</head>
+<body>
+<h1>Services Provided by LearnCodeWith Atharva</h1>
+<!--Going to bring footer there-->
+
+<!--<footer id="hostTag" th:replace="footer :: footer1">-->
+
+<!--</footer>-->
+
+<!--<footer id="hostTag" th:insert="footer :: footer1">-->
+
+<!--</footer>-->
+
+
+<footer id="hostTag" th:replace="footer :: footer1(${title},${subtitle})">
+
+</footer>
+
+</body>
+</html>
